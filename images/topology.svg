@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" width="1300" height="720" font-family="Helvetica, Arial, sans-serif">
+<rect width="1300" height="720" fill="#ffffff"/>
+<rect x="300" y="20" width="700" height="195" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="318" y="50" font-size="18" fill="#1d4ed8" text-anchor="start" font-weight="bold">ZONE 0</text>
+<text x="318" y="70" font-size="13" fill="#374151" text-anchor="start">Backbone · OSPF area 0</text>
+<rect x="20" y="290" width="610" height="410" rx="16" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="38" y="320" font-size="18" fill="#15803d" text-anchor="start" font-weight="bold">ZONE 1</text>
+<text x="38" y="340" font-size="13" fill="#374151" text-anchor="start">OSPF area 1</text>
+<rect x="670" y="290" width="610" height="410" rx="16" fill="#faf5ff" stroke="#7e22ce" stroke-width="2"/>
+<text x="1262" y="320" font-size="18" fill="#7e22ce" text-anchor="end" font-weight="bold">ZONE 2</text>
+<text x="1262" y="340" font-size="13" fill="#374151" text-anchor="end">OSPF area 2</text>
+<line x1="540" y1="150" x2="450" y2="390" stroke="#dc2626" stroke-width="3"/>
+<line x1="540" y1="150" x2="850" y2="390" stroke="#dc2626" stroke-width="3"/>
+<line x1="540" y1="150" x2="880" y2="150" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="450" y1="390" x2="190" y2="500" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="450" y1="390" x2="450" y2="530" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="190" y1="500" x2="190" y2="640" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="450" y1="530" x2="450" y2="640" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="850" y1="390" x2="850" y2="530" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="850" y1="390" x2="1110" y2="500" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="850" y1="530" x2="850" y2="640" stroke="#4b5563" stroke-width="2.5"/>
+<line x1="1110" y1="500" x2="1110" y2="640" stroke="#4b5563" stroke-width="2.5"/>
+<circle cx="540" cy="150" r="32" fill="#1d4ed8"/>
+<path d="M546 156 L557 167 m-8 0 l8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M534 144 L523 133 m8 0 l-8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M546 144 L557 133 m-8 0 l8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M534 156 L523 167 m8 0 l-8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="492" y="146" font-size="15" fill="#111827" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Router4</text>
+<text x="492" y="164" font-size="12" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">Backbone router</text>
+<rect x="668" y="130" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M688 143 L732 143 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M732 157 L688 157 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="710" y="193" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Switch7</text>
+<rect x="810.0" y="122" width="140" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="880" y="145" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">PC7</text>
+<text x="880" y="165" font-size="12" fill="#374151" text-anchor="middle">192.168.1.2</text>
+<text x="625" y="126" font-size="12" fill="#111827" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.1.0/24</text>
+<circle cx="450" cy="390" r="32" fill="#1d4ed8"/>
+<path d="M456 396 L467 407 m-8 0 l8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M444 384 L433 373 m8 0 l-8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M456 384 L467 373 m-8 0 l8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M444 396 L433 407 m8 0 l-8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="402" y="388" font-size="15" fill="#111827" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Router6</text>
+<text x="402" y="406" font-size="12" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">ABR</text>
+<circle cx="850" cy="390" r="32" fill="#1d4ed8"/>
+<path d="M856 396 L867 407 m-8 0 l8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M844 384 L833 373 m8 0 l-8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M856 384 L867 373 m-8 0 l8 0 l0 8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M844 396 L833 407 m8 0 l-8 0 l0 -8" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="898" y="388" font-size="15" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Router5</text>
+<text x="898" y="406" font-size="12" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">ABR</text>
+<text x="405" y="244" font-size="13" fill="#b91c1c" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">20.0.0.0/30</text>
+<text x="405" y="262" font-size="11" fill="#1f2937" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">R4 .1 (Se0/0/0)  —  R6 .2</text>
+<text x="760" y="244" font-size="13" fill="#b91c1c" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">10.0.0.0/30</text>
+<text x="760" y="262" font-size="11" fill="#1f2937" text-anchor="start" stroke="#ffffff" stroke-width="4" paint-order="stroke">R4 .1 (Se0/0/1)  —  R5 .2</text>
+<rect x="148" y="480" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M168 493 L212 493 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M212 507 L168 507 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="202" y="545" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Switch3</text>
+<rect x="408" y="510" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M428 523 L472 523 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M472 537 L428 537 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="462" y="575" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Switch4</text>
+<rect x="808" y="510" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M828 523 L872 523 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M872 537 L828 537 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="862" y="575" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Switch6</text>
+<rect x="1068" y="480" width="84" height="40" rx="7" fill="#0f766e"/>
+<path d="M1088 493 L1132 493 m-8 -5 l8 5 l-8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<path d="M1132 507 L1088 507 m8 -5 l-8 5 l8 5" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="1122" y="545" font-size="14" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">Switch5</text>
+<text x="285" y="440" font-size="12" fill="#111827" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.4.0/24</text>
+<text x="462" y="468" font-size="12" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.5.0/24</text>
+<text x="862" y="468" font-size="12" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.3.0/24</text>
+<text x="1010" y="430" font-size="12" fill="#111827" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke">192.168.2.0/24</text>
+<rect x="105.0" y="612" width="170" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="190" y="635" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">PC3</text>
+<text x="190" y="655" font-size="12" fill="#374151" text-anchor="middle">192.168.4.2</text>
+<rect x="365.0" y="612" width="170" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="450" y="635" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">PC4</text>
+<text x="450" y="655" font-size="12" fill="#374151" text-anchor="middle">192.168.5.2</text>
+<rect x="765.0" y="612" width="170" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="850" y="635" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">PC5</text>
+<text x="850" y="655" font-size="12" fill="#374151" text-anchor="middle">192.168.3.2</text>
+<rect x="1025.0" y="612" width="170" height="56" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1110" y="635" font-size="14" fill="#111827" text-anchor="middle" font-weight="bold">PC6</text>
+<text x="1110" y="655" font-size="12" fill="#374151" text-anchor="middle">192.168.2.2</text>
+</svg>
